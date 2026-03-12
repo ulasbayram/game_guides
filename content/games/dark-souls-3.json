@@ -1,0 +1,18 @@
+{
+  "id": 1773331949620,
+  "title": "Dark Souls III",
+  "slug": "dark-souls-3",
+  "coverImage": "https://upload.wikimedia.org/wikipedia/en/b/bb/Dark_souls_3_cover_art.jpg",
+  "backgroundBanner": "",
+  "genre": [
+    "Action RPG",
+    "Soulslike"
+  ],
+  "platforms": [
+    "PC",
+    "PS4",
+    "Xbox One"
+  ],
+  "developer": "FromSoftware",
+  "releaseDate": "Apr 12, 2016"
+}

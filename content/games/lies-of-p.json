@@ -1,0 +1,20 @@
+{
+  "id": 1773332570053,
+  "title": "Lies of P",
+  "slug": "lies-of-p",
+  "coverImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1627720/library_600x900_2x.jpg",
+  "backgroundBanner": "",
+  "genre": [
+    "Action RPG",
+    "Soulslike"
+  ],
+  "platforms": [
+    "PC",
+    "PS4",
+    "PS5",
+    "Xbox One",
+    "Xbox Series X|S"
+  ],
+  "developer": "Neowiz Games / Round8 Studio",
+  "releaseDate": "Sep 19, 2023"
+}

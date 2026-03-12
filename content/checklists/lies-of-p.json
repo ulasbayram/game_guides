@@ -1,0 +1,21 @@
+{
+  "bosses": [
+    { "id": "lop-parade-master", "name": "Parade Master", "location": "Krat City Hall" },
+    { "id": "lop-mad-donkey", "name": "Mad Donkey", "location": "Inside the House on Elysion Boulevard" },
+    { "id": "lop-scrapped-watchman", "name": "Scrapped Watchman", "location": "Krat City Hall Courtyard" },
+    { "id": "lop-puppet-king", "name": "King's Flame, Fuoco", "location": "Venigni Works" },
+    { "id": "lop-eldest-of-black-rabbit", "name": "Eldest of the Black Rabbit Brotherhood", "location": "Malum District" },
+    { "id": "lop-fallen-archbishop", "name": "Fallen Archbishop Andreus", "location": "St. Frangelico Cathedral" },
+    { "id": "lop-king-of-puppets", "name": "King of Puppets", "location": "Estella Opera House" },
+    { "id": "lop-champion-victor", "name": "Champion Victor", "location": "Grand Exhibition" },
+    { "id": "lop-owl-doctor", "name": "Owl Doctor", "location": "Rosa Isabelle Street" },
+    { "id": "lop-green-monster", "name": "Green Monster of the Swamp", "location": "Barren Swamp" },
+    { "id": "lop-puppet-devouring-green-monster", "name": "Puppet-Devouring Green Monster", "location": "Barren Swamp" },
+    { "id": "lop-walker-of-illusions", "name": "Walker of Illusions", "location": "Estella Opera House" },
+    { "id": "lop-corrupted-parade-master", "name": "Corrupted Parade Master", "location": "Grand Exhibition" },
+    { "id": "lop-black-rabbit-brotherhood", "name": "Black Rabbit Brotherhood", "location": "Relic of Trismegistus" },
+    { "id": "lop-laxasia", "name": "Laxasia, the Complete", "location": "Arche Abbey" },
+    { "id": "lop-simon-manus", "name": "Simon Manus, Awakened God", "location": "Arche Abbey" },
+    { "id": "lop-nameless-puppet", "name": "The Nameless Puppet", "location": "Under the Abyss" }
+  ]
+}

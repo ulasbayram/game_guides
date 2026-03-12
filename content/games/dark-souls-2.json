@@ -1,0 +1,20 @@
+{
+  "id": 1773332466824,
+  "title": "Dark Souls II",
+  "slug": "dark-souls-2",
+  "coverImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/335300/library_600x900_2x.jpg",
+  "backgroundBanner": "",
+  "genre": [
+    "Action RPG",
+    "Soulslike"
+  ],
+  "platforms": [
+    "PC",
+    "PS3",
+    "Xbox 360",
+    "PS4",
+    "Xbox One"
+  ],
+  "developer": "FromSoftware",
+  "releaseDate": "Mar 11, 2014"
+}

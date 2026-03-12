@@ -1,0 +1,16 @@
+{
+  "id": 1773332576769,
+  "title": "Bloodborne",
+  "slug": "bloodborne",
+  "coverImage": "https://upload.wikimedia.org/wikipedia/en/6/68/Bloodborne_Cover_Wallpaper.jpg",
+  "backgroundBanner": "",
+  "genre": [
+    "Action RPG",
+    "Soulslike"
+  ],
+  "platforms": [
+    "PS4"
+  ],
+  "developer": "FromSoftware",
+  "releaseDate": "Mar 24, 2015"
+}

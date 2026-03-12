@@ -1,0 +1,26 @@
+{
+  "bosses": [
+    { "id": "bb-cleric-beast", "name": "Cleric Beast", "location": "Central Yharnam" },
+    { "id": "bb-gascoigne", "name": "Father Gascoigne", "location": "Central Yharnam" },
+    { "id": "bb-blood-starved-beast", "name": "Blood-starved Beast", "location": "Old Yharnam" },
+    { "id": "bb-witch-of-hemwick", "name": "Witch of Hemwick", "location": "Hemwick Charnel Lane" },
+    { "id": "bb-vicar-amelia", "name": "Vicar Amelia", "location": "Cathedral Ward" },
+    { "id": "bb-shadows-of-yharnam", "name": "Shadows of Yharnam", "location": "Forbidden Woods" },
+    { "id": "bb-rom", "name": "Rom, the Vacuous Spider", "location": "Moonside Lake" },
+    { "id": "bb-one-reborn", "name": "The One Reborn", "location": "Yahar'gul, Unseen Village" },
+    { "id": "bb-darkbeast-paarl", "name": "Darkbeast Paarl", "location": "Hypogean Gaol" },
+    { "id": "bb-amygdala", "name": "Amygdala", "location": "Nightmare Frontier" },
+    { "id": "bb-micolash", "name": "Micolash, Host of the Nightmare", "location": "Nightmare of Mensis" },
+    { "id": "bb-mergo", "name": "Mergo's Wet Nurse", "location": "Nightmare of Mensis" },
+    { "id": "bb-celestial-emissary", "name": "Celestial Emissary", "location": "Upper Cathedral Ward" },
+    { "id": "bb-ebrietas", "name": "Ebrietas, Daughter of the Cosmos", "location": "Upper Cathedral Ward" },
+    { "id": "bb-martyr-logarius", "name": "Martyr Logarius", "location": "Cainhurst Castle" },
+    { "id": "bb-gehrman", "name": "Gehrman, the First Hunter", "location": "Hunter's Dream" },
+    { "id": "bb-moon-presence", "name": "Moon Presence", "location": "Hunter's Dream" },
+    { "id": "bb-ludwig", "name": "Ludwig, the Accursed", "location": "Hunter's Nightmare (DLC)" },
+    { "id": "bb-living-failures", "name": "Living Failures", "location": "Research Hall (DLC)" },
+    { "id": "bb-lady-maria", "name": "Lady Maria of the Astral Clocktower", "location": "Astral Clocktower (DLC)" },
+    { "id": "bb-laurence", "name": "Laurence, the First Vicar", "location": "Hunter's Nightmare (DLC)" },
+    { "id": "bb-orphan-of-kos", "name": "Orphan of Kos", "location": "Fishing Hamlet (DLC)" }
+  ]
+}

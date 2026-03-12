@@ -1,0 +1,21 @@
+{
+  "id": 1773332460936,
+  "title": "Dark Souls",
+  "slug": "dark-souls-1",
+  "coverImage": "https://upload.wikimedia.org/wikipedia/en/8/8d/Dark_Souls_Cover_Art.jpg",
+  "backgroundBanner": "",
+  "genre": [
+    "Action RPG",
+    "Soulslike"
+  ],
+  "platforms": [
+    "PC",
+    "PS3",
+    "Xbox 360",
+    "PS4",
+    "Xbox One",
+    "Nintendo Switch"
+  ],
+  "developer": "FromSoftware",
+  "releaseDate": "Sep 22, 2011"
+}

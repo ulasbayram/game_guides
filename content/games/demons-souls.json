@@ -1,0 +1,17 @@
+{
+  "id": 1773332473554,
+  "title": "Demon's Souls",
+  "slug": "demons-souls",
+  "coverImage": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co2kj9.jpg",
+  "backgroundBanner": "",
+  "genre": [
+    "Action RPG",
+    "Soulslike"
+  ],
+  "platforms": [
+    "PS3",
+    "PS5"
+  ],
+  "developer": "FromSoftware / Bluepoint Games",
+  "releaseDate": "Feb 5, 2009 (PS3) / Nov 12, 2020 (PS5)"
+}

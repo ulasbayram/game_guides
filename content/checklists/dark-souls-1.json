@@ -1,0 +1,30 @@
+{
+  "bosses": [
+    { "id": "ds1-asylum-demon", "name": "Asylum Demon", "location": "Northern Undead Asylum" },
+    { "id": "ds1-taurus-demon", "name": "Taurus Demon", "location": "Undead Burg" },
+    { "id": "ds1-bell-gargoyles", "name": "Bell Gargoyles", "location": "Undead Parish" },
+    { "id": "ds1-capra-demon", "name": "Capra Demon", "location": "Lower Undead Burg" },
+    { "id": "ds1-gaping-dragon", "name": "Gaping Dragon", "location": "The Depths" },
+    { "id": "ds1-chaos-witch-quelaag", "name": "Chaos Witch Quelaag", "location": "Quelaag's Domain" },
+    { "id": "ds1-iron-golem", "name": "Iron Golem", "location": "Sen's Fortress" },
+    { "id": "ds1-ornstein-smough", "name": "Ornstein & Smough", "location": "Anor Londo" },
+    { "id": "ds1-sif", "name": "Great Grey Wolf Sif", "location": "Darkroot Garden" },
+    { "id": "ds1-moonlight-butterfly", "name": "Moonlight Butterfly", "location": "Darkroot Garden" },
+    { "id": "ds1-pinwheel", "name": "Pinwheel", "location": "Catacombs" },
+    { "id": "ds1-nito", "name": "Gravelord Nito", "location": "Tomb of the Giants" },
+    { "id": "ds1-seath", "name": "Seath the Scaleless", "location": "Crystal Cave" },
+    { "id": "ds1-four-kings", "name": "Four Kings", "location": "The Abyss" },
+    { "id": "ds1-bed-of-chaos", "name": "Bed of Chaos", "location": "Lost Izalith" },
+    { "id": "ds1-ceaseless-discharge", "name": "Ceaseless Discharge", "location": "Demon Ruins" },
+    { "id": "ds1-demon-firesage", "name": "Demon Firesage", "location": "Demon Ruins" },
+    { "id": "ds1-centipede-demon", "name": "Centipede Demon", "location": "Demon Ruins" },
+    { "id": "ds1-stray-demon", "name": "Stray Demon", "location": "Northern Undead Asylum" },
+    { "id": "ds1-crossbreed-priscilla", "name": "Crossbreed Priscilla", "location": "Painted World of Ariamis" },
+    { "id": "ds1-dark-sun-gwyndolin", "name": "Dark Sun Gwyndolin", "location": "Anor Londo" },
+    { "id": "ds1-gwyn", "name": "Gwyn, Lord of Cinder", "location": "Kiln of the First Flame" },
+    { "id": "ds1-sanctuary-guardian", "name": "Sanctuary Guardian", "location": "Sanctuary Garden (DLC)" },
+    { "id": "ds1-artorias", "name": "Knight Artorias", "location": "Royal Wood (DLC)" },
+    { "id": "ds1-kalameet", "name": "Black Dragon Kalameet", "location": "Royal Wood (DLC)" },
+    { "id": "ds1-manus", "name": "Manus, Father of the Abyss", "location": "Chasm of the Abyss (DLC)" }
+  ]
+}

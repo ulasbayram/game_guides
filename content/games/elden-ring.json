@@ -1,0 +1,11 @@
+{
+  "id": 1,
+  "title": "Elden Ring",
+  "slug": "elden-ring",
+  "coverImage": "https://upload.wikimedia.org/wikipedia/en/b/b9/Elden_Ring_Box_art.jpg",
+  "backgroundBanner": "",
+  "genre": ["Action RPG", "Open World", "Soulslike"],
+  "platforms": ["PC", "PS5", "Xbox Series X|S"],
+  "developer": "FromSoftware",
+  "releaseDate": "Feb 25, 2022"
+}

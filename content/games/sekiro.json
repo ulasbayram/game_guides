@@ -1,0 +1,19 @@
+{
+  "id": 1773332551976,
+  "title": "Sekiro: Shadows Die Twice",
+  "slug": "sekiro",
+  "coverImage": "https://upload.wikimedia.org/wikipedia/en/6/6e/Sekiro_art.jpg",
+  "backgroundBanner": "",
+  "genre": [
+    "Action-Adventure",
+    "Soulslike"
+  ],
+  "platforms": [
+    "PC",
+    "PS4",
+    "Xbox One",
+    "Google Stadia"
+  ],
+  "developer": "FromSoftware",
+  "releaseDate": "Mar 22, 2019"
+}

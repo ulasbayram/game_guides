@@ -1,0 +1,22 @@
+{
+  "bosses": [
+    { "id": "sek-gyoubu", "name": "Gyoubu Masataka Oniwa", "location": "Ashina Outskirts" },
+    { "id": "sek-lady-butterfly", "name": "Lady Butterfly", "location": "Hirata Estate" },
+    { "id": "sek-genichiro", "name": "Genichiro Ashina", "location": "Ashina Castle" },
+    { "id": "sek-blazing-bull", "name": "Blazing Bull", "location": "Ashina Castle Gate" },
+    { "id": "sek-folding-screen-monkeys", "name": "Folding Screen Monkeys", "location": "Senpou Temple" },
+    { "id": "sek-guardian-ape", "name": "Guardian Ape", "location": "Sunken Valley" },
+    { "id": "sek-headless-ape", "name": "Headless Ape", "location": "Ashina Depths" },
+    { "id": "sek-corrupted-monk", "name": "Corrupted Monk (Illusion)", "location": "Mibu Village" },
+    { "id": "sek-true-monk", "name": "True Corrupted Monk", "location": "Fountainhead Palace" },
+    { "id": "sek-great-shinobi-owl", "name": "Great Shinobi Owl", "location": "Ashina Castle" },
+    { "id": "sek-owl-father", "name": "Owl (Father)", "location": "Hirata Estate (Memory)" },
+    { "id": "sek-divine-dragon", "name": "Divine Dragon", "location": "Fountainhead Palace" },
+    { "id": "sek-demon-of-hatred", "name": "Demon of Hatred", "location": "Ashina Outskirts" },
+    { "id": "sek-isshin-ashina", "name": "Isshin Ashina", "location": "Ashina Castle (Shura)" },
+    { "id": "sek-isshin-sword-saint", "name": "Isshin, the Sword Saint", "location": "Ashina Reservoir" },
+    { "id": "sek-inner-father", "name": "Inner Father", "location": "Reflection of Strength" },
+    { "id": "sek-inner-genichiro", "name": "Inner Genichiro", "location": "Reflection of Strength" },
+    { "id": "sek-inner-isshin", "name": "Inner Isshin", "location": "Reflection of Strength" }
+  ]
+}

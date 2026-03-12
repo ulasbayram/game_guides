@@ -1,0 +1,21 @@
+{
+  "bosses": [
+    { "id": "des-phalanx", "name": "Phalanx", "location": "Boletarian Palace 1-1" },
+    { "id": "des-tower-knight", "name": "Tower Knight", "location": "Boletarian Palace 1-2" },
+    { "id": "des-penetrator", "name": "Penetrator", "location": "Boletarian Palace 1-3" },
+    { "id": "des-old-king-allant", "name": "Old King Allant", "location": "Boletarian Palace 1-4" },
+    { "id": "des-armor-spider", "name": "Armor Spider", "location": "Stonefang Tunnel 2-1" },
+    { "id": "des-flamelurker", "name": "Flamelurker", "location": "Stonefang Tunnel 2-2" },
+    { "id": "des-dragon-god", "name": "Dragon God", "location": "Stonefang Tunnel 2-3" },
+    { "id": "des-fools-idol", "name": "Fool's Idol", "location": "Tower of Latria 3-1" },
+    { "id": "des-maneater", "name": "Maneater", "location": "Tower of Latria 3-2" },
+    { "id": "des-old-monk", "name": "Old Monk", "location": "Tower of Latria 3-3" },
+    { "id": "des-adjudicator", "name": "Adjudicator", "location": "Shrine of Storms 4-1" },
+    { "id": "des-old-hero", "name": "Old Hero", "location": "Shrine of Storms 4-2" },
+    { "id": "des-storm-king", "name": "Storm King", "location": "Shrine of Storms 4-3" },
+    { "id": "des-leechmonger", "name": "Leechmonger", "location": "Valley of Defilement 5-1" },
+    { "id": "des-dirty-colossus", "name": "Dirty Colossus", "location": "Valley of Defilement 5-2" },
+    { "id": "des-maiden-astraea", "name": "Maiden Astraea", "location": "Valley of Defilement 5-3" },
+    { "id": "des-king-allant", "name": "King Allant (True Form)", "location": "End Game" }
+  ]
+}
